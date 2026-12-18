@@ -29,30 +29,30 @@ jobs:
 
       - name: Download JADX
         run: |
-         curl -fL --retry 3 \
-         https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip \
-         -o /tmp/jadx.zip
+          curl -fL --retry 3 \
+            https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip \
+            -o /tmp/jadx.zip
 
-         echo '1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3  /tmp/jadx.zip' | sha256sum -c -
+          echo '1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3  /tmp/jadx.zip' | sha256sum -c -
 
-         mkdir -p /tmp/jadx
-         unzip -q /tmp/jadx.zip -d /tmp/jadx
+          mkdir -p /tmp/jadx
+          unzip -q /tmp/jadx.zip -d /tmp/jadx
 
-         chmod +x /tmp/jadx/bin/jadx
-         /tmp/jadx/bin/jadx --version
-    
+          chmod +x /tmp/jadx/bin/jadx
+          /tmp/jadx/bin/jadx --version
 
       - name: Download Apktool
         run: |
           curl -fL --retry 3 \
             https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar \
             -o /tmp/apktool.jar
+
           echo 'dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423  /tmp/apktool.jar' | sha256sum -c -
 
       - name: Decompile Java sources with JADX
         run: |
           mkdir -p output
-          /tmp/jadx/jadx-1.5.6/bin/jadx \
+          /tmp/jadx/bin/jadx \
             --show-bad-code \
             -d output/jadx \
             input/MiXplorer_Super-6.71.16.apk
@@ -77,4 +77,3 @@ jobs:
           path: MiXplorer-decompiled.zip
           if-no-files-found: warn
           retention-days: 7
-          
