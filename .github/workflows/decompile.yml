@@ -52,10 +52,21 @@ jobs:
       - name: Decompile Java sources with JADX
         run: |
           mkdir -p output
+
+          set +e
           /tmp/jadx/bin/jadx \
             --show-bad-code \
             -d output/jadx \
             input/MiXplorer_Super-6.71.16.apk
+
+          JADX_EXIT=$?
+          set -e
+
+          if [ "$JADX_EXIT" -eq 3 ]; then
+            echo "::warning::JADX completed with decompilation errors. Partial output is preserved."
+          elif [ "$JADX_EXIT" -ne 0 ]; then
+            exit "$JADX_EXIT"
+          fi
 
       - name: Decode resources and Smali with Apktool
         run: |
