@@ -1,6 +1,6 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="10dp" android:background="#242424">
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
-        <TextView android:id="@+id/name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#FFFFFF" android:textSize="15sp" android:maxLines="2" android:ellipsize="end" />
+        <TextView androidл8ьни8нмшем7м:id="@+id/name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#FFFFFF" android:textSize="15sp" android:maxLines="2" android:ellipsize="end" />
         <TextView android:id="@+id/more" android:layout_width="40dp" android:layout_height="40dp" android:gravity="center" android:text="⋮" android:textColor="#FFFFFF" android:textSize="24sp" android:contentDescription="Действия с файлом" />
     </LinearLayout>
     <TextView android:id="@+id/details" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#999999" android:textSize="12sp" />
