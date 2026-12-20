@@ -43,7 +43,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-public class MainActivity extends Activity {
+public class MainActivity extends AppCompatActivity {
     private static final int SORT_NAME=0, SORT_SIZE=1, SORT_DATE=2, SORT_TYPE=3;
     private final List<TabState> tabStates=new ArrayList<>();
     private final List<Entry> visibleFiles=new ArrayList<>();
