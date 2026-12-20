@@ -1,0 +1,39 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#191919" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="MIPlorer" android:textColor="#FFFFFF" android:textSize="23sp" android:textStyle="bold" />
+        <Button android:id="@+id/chooseFolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Папка" />
+        <Button android:id="@+id/addTab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" />
+        <Button android:id="@+id/newFolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+ Папка" />
+        <Button android:id="@+id/viewMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сетка" />
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false" android:scrollbars="none">
+        <LinearLayout android:id="@+id/tabs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" />
+    </HorizontalScrollView>
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Поиск в текущей папке" android:singleLine="true" android:textColor="#FFFFFF" android:textColorHint="#999999" android:backgroundTint="#8E7CC3" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/path" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#BBBBBB" android:text="Внутреннее хранилище приложения" android:maxLines="1" android:ellipsize="middle" />
+        <Spinner android:id="@+id/sort" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#252525" android:padding="5dp">
+        <TextView android:id="@+id/selectionInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Выбрано: 0" android:textColor="#FFFFFF" android:padding="4dp" />
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/copySelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Копировать" />
+                <Button android:id="@+id/cutSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Вырезать" />
+                <Button android:id="@+id/pasteSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Вставить" />
+                <Button android:id="@+id/trashSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="В корзину" />
+                <Button android:id="@+id/restoreTrash" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Корзина" />
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/favoriteCurrent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☆ В избранное" />
+            <Button android:id="@+id/operationHistory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="История" />
+            <Button android:id="@+id/propertiesSelected" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Свойства" android:enabled="false" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/files" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
