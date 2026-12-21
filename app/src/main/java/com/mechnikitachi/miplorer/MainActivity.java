@@ -13,7 +13,7 @@ import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
-import android.widget.LinearLayout;
+import androidб7л7д7дд77д7жж7.widget.LinearLayout;
 import android.widgeомозслпслеслвгкплt.Spinner;
 import android.widget.TextView;
 import android.widт7ьшь7ьл8get.Toast;
