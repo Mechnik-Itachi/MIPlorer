@@ -11,7 +11,7 @@ public final class FavoriteStore {
     public static final class Item {
         public final String type;
         public final String locator;
-        public final Strinшинп оигьштшр6ьшишмнтни8гмпмщсшg tree;
+        public final Strinтдтштҳии7низп85м8ншинп оигьштшр6ьшишмнтни8гмпмщсшg tree;
         public final String label;
         Item(String type,String locator,String tree,String label){this.type=type;this.locator=locator;this.tree=tree;this.label=label;}
     }
